@@ -34,9 +34,7 @@
 
 <h3 align="center">About Me</h3>
 
-<table>
-  <tr>
-    <td width="58%" valign="top">
+<img align="right" width="305" src="./assets/desk.gif" alt="Coding desk with cats" />
 
 ```js
 const ran = {
@@ -49,10 +47,8 @@ const ran = {
     "Cyber Security",
   ],
   languages: [
-    "Dart",
-    "JavaScript",
-    "TypeScript",
-    "Python",
+    "Dart", "JavaScript",
+    "TypeScript", "Python",
   ],
   projects: [
     "filemorph",
@@ -62,12 +58,7 @@ const ran = {
 };
 ```
 
-</td>
-    <td width="42%" align="center" valign="middle">
-      <img src="./assets/desk.gif" width="245" alt="Coding desk with cats" />
-    </td>
-  </tr>
-</table>
+<br clear="all" />
 
 ---
 
