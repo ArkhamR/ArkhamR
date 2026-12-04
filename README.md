@@ -1,0 +1,124 @@
+<p align="center">
+  <img src="./assets/banner.png" alt="Welcome to Ran's GitHub" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/ArkhamR?tab=repositories">
+    <img src="https://img.shields.io/badge/REPOSITORIES-0D1117?style=for-the-badge&logo=github&logoColor=F0F6FC" alt="Repositories" />
+  </a>
+  <a href="https://arkhamr.github.io/filemorph/">
+    <img src="https://img.shields.io/badge/FILEMORPH-0D1117?style=for-the-badge&logo=vercel&logoColor=F0F6FC" alt="FileMorph Live" />
+  </a>
+  <a href="https://arkhamr.github.io/devtools-deck/">
+    <img src="https://img.shields.io/badge/DEVTOOLS_DECK-0D1117?style=for-the-badge&logo=gnometerminal&logoColor=F0F6FC" alt="DevTools Deck Live" />
+  </a>
+  <a href="mailto:hello@example.com">
+    <img src="https://img.shields.io/badge/CONTACT-0D1117?style=for-the-badge&logo=maildotru&logoColor=F0F6FC" alt="Contact" />
+  </a>
+</p>
+
+---
+
+<h3 align="center">About Me</h3>
+
+<table>
+  <tr>
+    <td width="58%" valign="top">
+
+```js
+const ran = {
+  handle: "ArkhamR",
+  pronouns: "he/him",
+  focus: [
+    "Local-first Web Tools",
+    "CLI Automation & Utilities",
+    "Interactive Graphics & Creative Code",
+  ],
+  building: [
+    "filemorph — offline file type converter",
+    "tidyfiles — smart organizer & renamer CLI",
+    "devtools-deck — everyday developer toolkit",
+  ],
+  stack: {
+    languages: ["JavaScript", "TypeScript", "Python", "Lua"],
+    web: ["HTML5", "CSS3", "Node.js", "Canvas / WebCrypto"],
+    craft: ["Git", "Linux / CLI", "Blender", "Monochrome UI"],
+  },
+  philosophy: "Fast, zero-bloat tools that stay private on your machine.",
+};
+```
+
+> *"Good tools disappear into the workflow — fast, local, and built without noise."*
+
+</td>
+    <td width="42%" align="center" valign="middle">
+      <img src="./assets/coding-cat.svg" width="330" alt="Monochrome coding desk with cats" />
+    </td>
+  </tr>
+</table>
+
+---
+
+<h3 align="center">Featured Tools</h3>
+
+| Project | What it does | Stack |
+| :--- | :--- | :--- |
+| **[filemorph](https://github.com/ArkhamR/filemorph)** | Privacy-first browser file converter for images (`PNG`/`JPG`/`WebP`/`BMP`/`ICO`/`SVG`), structured data (`JSON`/`CSV`/`TSV`/`YAML`/`XML`/`Markdown`), and text/Base64. Zero server uploads. | `JavaScript` `HTML5` `Canvas` |
+| **[tidyfiles](https://github.com/ArkhamR/tidyfiles)** | Zero-dependency Python CLI to organize messy folders with rollback undo, bulk-rename via regex templates, hunt SHA-256 duplicates, and convert `CSV`/`JSON`/`TSV`/`Markdown`. | `Python 3` `CLI` `stdlib` |
+| **[devtools-deck](https://github.com/ArkhamR/devtools-deck)** | Offline monochrome developer Swiss Army knife: JSON formatter & diff, live Regex lab, JWT & Base64 inspector, WebCrypto hash generator, color contrast converter, and timestamps. | `JavaScript` `CSS3` `WebCrypto` |
+
+---
+
+<h3 align="center">Technologies</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/JAVASCRIPT-11161D?style=for-the-badge&logo=javascript&logoColor=F0F6FC" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TYPESCRIPT-11161D?style=for-the-badge&logo=typescript&logoColor=F0F6FC" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/PYTHON-11161D?style=for-the-badge&logo=python&logoColor=F0F6FC" alt="Python" />
+  <img src="https://img.shields.io/badge/LUA-11161D?style=for-the-badge&logo=lua&logoColor=F0F6FC" alt="Lua" />
+  <img src="https://img.shields.io/badge/HTML5-11161D?style=for-the-badge&logo=html5&logoColor=F0F6FC" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-11161D?style=for-the-badge&logo=css3&logoColor=F0F6FC" alt="CSS3" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/NODE.JS-11161D?style=for-the-badge&logo=nodedotjs&logoColor=F0F6FC" alt="Node.js" />
+  <img src="https://img.shields.io/badge/REACT-11161D?style=for-the-badge&logo=react&logoColor=F0F6FC" alt="React" />
+  <img src="https://img.shields.io/badge/GIT-11161D?style=for-the-badge&logo=git&logoColor=F0F6FC" alt="Git" />
+  <img src="https://img.shields.io/badge/GITHUB_ACTIONS-11161D?style=for-the-badge&logo=githubactions&logoColor=F0F6FC" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/BLENDER-11161D?style=for-the-badge&logo=blender&logoColor=F0F6FC" alt="Blender" />
+  <img src="https://img.shields.io/badge/VS_CODE-11161D?style=for-the-badge&logo=visualstudiocode&logoColor=F0F6FC" alt="VS Code" />
+</p>
+
+---
+
+<h3 align="center">Statistics</h3>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=ArkhamR&background=0D1117&border=30363D&stroke=30363D&ring=F0F6FC&fire=F0F6FC&currStreakNum=F0F6FC&sideNums=E6EDF3&currStreakLabel=8B949E&sideLabels=8B949E&dates=6E7681&border_radius=10" alt="ArkhamR GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ArkhamR&bg_color=0d1117&color=c9d1d9&line=f0f6fc&point=ffffff&area=true&area_color=30363d&hide_border=false&border_color=30363d&custom_title=ArkhamR's%20Contribution%20Graph" width="100%" alt="ArkhamR Contribution Activity Graph" />
+</p>
+
+<!--
+  AUTO-GENERATED BY GITHUB ACTIONS (ANTI-ERROR / 100% UPTIME)
+  Setelah push repo ini ke GitHub dan kedua workflow selesai jalan sekali di tab Actions,
+  hapus komentar HTML ini untuk menampilkan Profile Summary Cards & Monochrome Snake!
+
+<p align="center">
+  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" width="100%" alt="Profile Details" />
+</p>
+<p align="center">
+  <img src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" width="49%" alt="Top Languages by Repo" />
+  <img src="./profile-summary-card-output/github_dark/3-stats.svg" width="49%" alt="GitHub Stats" />
+</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ArkhamR/ArkhamR/output/github-snake-dark.svg" width="100%" alt="Contribution Snake" />
+</p>
+-->
+
+---
+
+<p align="center">
+  <sub>crafted in monochrome · <strong>ArkhamR</strong></sub>
+</p>
