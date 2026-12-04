@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="./assets/banner.gif" alt="ARKHAMR — Monochrome Cyber-Noir Banner" width="100%" />
+  <img src="./assets/banner.gif" alt="ArkhamR Banner" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=900&color=E6EDF3&center=true&vCenter=true&width=680&height=38&lines=Hey%2C+I'm+Ran+(ArkhamR)+%E2%80%94+building+quiet%2C+useful+tools.;Local-First+Web+Apps+%C2%B7+Zero-Bloat+CLI+%C2%B7+Creative+Code.;Dark+Monochrome+Craft+%E2%80%94+Fast%2C+Private%2C+Zero+Noise." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=E6EDF3&center=true&vCenter=true&width=640&height=38&lines=Hey%2C+I'm+Ran+(ArkhamR);Web%2C+CLI+%26+3D+Developer;Building+practical+tools+%26+open+source+projects" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -32,20 +32,13 @@
 
 ```js
 const ran = {
-  handle: "ArkhamR",
+  name: "Ran",
+  username: "ArkhamR",
   pronouns: "he/him",
-  vibe: "dark monochrome",
-  focus: [
-    "Local-first Web Tools",
-    "Zero-bloat CLI Apps",
-    "3D & Creative Code",
-  ],
-  shipping: [
-    "filemorph",
-    "tidyfiles",
-    "devtools-deck",
-  ],
-  motto: "Fast, private, quiet.",
+  role: "Web & Tools Developer",
+  languages: ["JavaScript", "TypeScript", "Python", "Lua"],
+  projects: ["filemorph", "tidyfiles", "devtools-deck"],
+  interests: ["Web Apps", "CLI Tools", "3D Modeling"],
 };
 ```
 
@@ -55,35 +48,28 @@ const ran = {
 
 </td>
     <td width="44%" align="center" valign="middle">
-      <img src="./assets/desk.gif" width="265" alt="Monochrome midnight coding desk with cats and rain" />
+      <img src="./assets/desk.gif" width="265" alt="Coding desk with cats" />
     </td>
   </tr>
 </table>
 
 ---
 
-<h3 align="center">Tech Stack &amp; Arsenal</h3>
+<h3 align="center">Tech Stack</h3>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=js,ts,py,lua,html,css,nodejs,react,git,github,vscode,blender&theme=dark&perline=6" alt="Tech Stack Icons" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/LOCAL--FIRST-11161D?style=for-the-badge&logoColor=F0F6FC" alt="Local-First" />
-  <img src="https://img.shields.io/badge/WEB_CANVAS_%26_CRYPTO-11161D?style=for-the-badge&logoColor=F0F6FC" alt="Web Canvas and Crypto" />
-  <img src="https://img.shields.io/badge/CLI_AUTOMATION-11161D?style=for-the-badge&logoColor=F0F6FC" alt="CLI Automation" />
-  <img src="https://img.shields.io/badge/MONOCHROME_UI-11161D?style=for-the-badge&logoColor=F0F6FC" alt="Monochrome UI" />
-</p>
-
 ---
 
-<h3 align="center">Featured Open-Source Tools</h3>
+<h3 align="center">Featured Projects</h3>
 
-| Project | Highlights | Core Stack |
+| Project | Description | Stack |
 | :--- | :--- | :--- |
-| **[filemorph](https://github.com/ArkhamR/filemorph)** | Local-first browser converter for **Images** (`PNG`/`JPG`/`WebP`/`BMP`/`ICO`/`SVG`), **Data** (`JSON`/`CSV`/`TSV`/`YAML`/`XML`/`MD`), and **Text/Base64**. Zero uploads. | `JavaScript` `HTML5` `Canvas` |
-| **[tidyfiles](https://github.com/ArkhamR/tidyfiles)** | Zero-dependency Python CLI to organize directories with **safe rollback undo**, bulk regex/template rename, **SHA-256 duplicate hunter**, and tabular conversion. | `Python 3` `CLI` `stdlib` |
-| **[devtools-deck](https://github.com/ArkhamR/devtools-deck)** | Offline monochrome developer suite: **JSON diff & formatter**, live **Regex lab**, **JWT inspector**, **WebCrypto SHA hasher + UUID v4**, **WCAG contrast** & timestamps. | `JavaScript` `CSS3` `WebCrypto` |
+| **[filemorph](https://github.com/ArkhamR/filemorph)** | Browser file converter for images (`PNG`, `JPG`, `WebP`, `BMP`, `ICO`, `SVG`), data (`JSON`, `CSV`, `TSV`, `YAML`, `XML`, `MD`), and text/Base64. Runs locally without server uploads. | `JavaScript` `HTML5` `Canvas` |
+| **[tidyfiles](https://github.com/ArkhamR/tidyfiles)** | Python CLI to sort folders with rollback undo, batch rename files via regex/templates, detect SHA-256 duplicates, and convert `CSV`/`JSON`/`TSV`/`Markdown`. | `Python 3` `CLI` |
+| **[devtools-deck](https://github.com/ArkhamR/devtools-deck)** | Offline developer utilities: JSON formatter & diff, live Regex tester, JWT decoder, WebCrypto SHA hasher + UUID v4, color contrast checker, and Unix timestamps. | `JavaScript` `CSS3` `WebCrypto` |
 
 ---
 
@@ -103,5 +89,5 @@ const ran = {
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f2630,100:30363d&height=95&section=footer&text=crafted%20in%20monochrome%20%C2%B7%20ArkhamR&fontColor=c9d1d9&fontSize=15&fontAlignY=72" width="100%" alt="Footer Wave" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f2630,100:30363d&height=95&section=footer&text=ArkhamR&fontColor=c9d1d9&fontSize=16&fontAlignY=72" width="100%" alt="Footer Wave" />
 </p>
