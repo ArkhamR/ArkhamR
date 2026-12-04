@@ -28,27 +28,31 @@
 
 <table>
   <tr>
-    <td width="56%" valign="top">
+    <td width="58%" valign="top">
 
 ```js
 const ran = {
   name: "Ran",
-  username: "ArkhamR",
+  handle: "ArkhamR",
   pronouns: "he/him",
   role: "Web & Tools Developer",
-  languages: ["JavaScript", "TypeScript", "Python", "Lua"],
-  projects: ["filemorph", "tidyfiles", "devtools-deck"],
-  interests: ["Web Apps", "CLI Tools", "3D Modeling"],
+  languages: [
+    "JavaScript",
+    "TypeScript",
+    "Python",
+    "Lua",
+  ],
+  projects: [
+    "filemorph",
+    "tidyfiles",
+    "devtools-deck",
+  ],
 };
 ```
 
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&border=true" width="100%" alt="Random Dev Quote" />
-</p>
-
 </td>
-    <td width="44%" align="center" valign="middle">
-      <img src="./assets/desk.gif" width="265" alt="Coding desk with cats" />
+    <td width="42%" align="center" valign="middle">
+      <img src="./assets/desk.gif" width="245" alt="Coding desk with cats" />
     </td>
   </tr>
 </table>
