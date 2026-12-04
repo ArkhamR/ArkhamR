@@ -28,24 +28,24 @@
 
 <table>
   <tr>
-    <td width="55%" valign="top">
+    <td width="56%" valign="top">
 
 ```js
 const ran = {
   handle: "ArkhamR",
   pronouns: "he/him",
-  vibe: "dark monochrome // midnight craft",
+  vibe: "dark monochrome",
   focus: [
     "Local-first Web Tools",
-    "Zero-dependency CLI Automation",
-    "Interactive 3D & Creative Code",
+    "Zero-bloat CLI Apps",
+    "3D & Creative Code",
   ],
-  shipping: {
-    filemorph: "offline universal file converter",
-    tidyfiles: "smart organizer, renamer & dedupe CLI",
-    devtools: "monochrome developer Swiss Army knife",
-  },
-  philosophy: "Good tools stay fast, local, and quiet.",
+  shipping: [
+    "filemorph",
+    "tidyfiles",
+    "devtools-deck",
+  ],
+  motto: "Fast, private, quiet.",
 };
 ```
 
@@ -54,8 +54,8 @@ const ran = {
 </p>
 
 </td>
-    <td width="45%" align="center" valign="middle">
-      <img src="./assets/desk.gif" width="380" alt="Monochrome midnight coding desk with cats and rain" />
+    <td width="44%" align="center" valign="middle">
+      <img src="./assets/desk.gif" width="265" alt="Monochrome midnight coding desk with cats and rain" />
     </td>
   </tr>
 </table>
