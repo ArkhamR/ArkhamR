@@ -19,6 +19,14 @@
   <a href="https://github.com/ArkhamR/devtools-deck">
     <img src="https://img.shields.io/badge/DEVTOOLS_DECK-0D1117?style=for-the-badge&logo=gnometerminal&logoColor=F0F6FC" alt="DevTools Deck" />
   </a>
+  <a href="https://github.com/ArkhamR/ArkhamR/issues/new?title=Guestbook%3A+Hi+Ran!&body=**From%3A**+%0A**Message%3A**+%0A">
+    <img src="https://img.shields.io/badge/SIGN_GUESTBOOK-F0F6FC?style=for-the-badge&logo=githubsponsors&logoColor=0D1117" alt="Sign Guestbook" />
+  </a>
+  <!-- Uncomment & ganti URL saat website portofolio sudah siap:
+  <a href="https://YOUR_PORTFOLIO_URL">
+    <img src="https://img.shields.io/badge/PORTFOLIO-0D1117?style=for-the-badge&logo=googlechrome&logoColor=F0F6FC" alt="Portfolio Website" />
+  </a>
+  -->
   <img src="https://komarev.com/ghpvc/?username=ArkhamR&label=VIEWS&color=161b22&style=for-the-badge" alt="Profile Views" />
 </p>
 
@@ -59,21 +67,75 @@ const ran = {
 
 ---
 
+<h3 align="center">Interactive Project Explorer</h3>
+
+<details>
+  <summary><strong>filemorph</strong> — Browser File Type Converter (click to expand)</summary>
+  <br />
+
+  - **What it converts:**
+    - **Images:** `PNG`, `JPG`, `WebP`, `BMP (24-bit)`, `ICO`, `SVG` rasterization, `Base64 Data URI`
+    - **Structured Data:** `JSON` ↔ `CSV` ↔ `TSV` ↔ `YAML` ↔ `XML` ↔ `Markdown Table`
+    - **Text & Web:** `Markdown` ↔ `HTML`, `UTF-8 Base64`, `URL Encode / Decode`
+  - **Try or inspect:** [Repository](https://github.com/ArkhamR/filemorph) · `git clone https://github.com/ArkhamR/filemorph.git`
+
+</details>
+
+<details>
+  <summary><strong>tidyfiles</strong> — Zero-Dependency Python File CLI (click to expand)</summary>
+  <br />
+
+  ```bash
+  # Preview organizing a messy folder by category
+  tidyfiles organize ~/Downloads --by category --dry-run
+
+  # Apply & rollback anytime
+  tidyfiles organize ~/Downloads --by category
+  tidyfiles undo ~/Downloads
+
+  # Batch rename, find SHA-256 duplicates, or convert CSV/JSON/MD
+  tidyfiles rename ./assets --template "{index:03d}_{slug}{ext}" --dry-run
+  tidyfiles dupes ./backup
+  tidyfiles convert report.csv --to md
+  ```
+
+  - **Source:** [ArkhamR/tidyfiles](https://github.com/ArkhamR/tidyfiles)
+
+</details>
+
+<details>
+  <summary><strong>devtools-deck</strong> — Offline Developer Utilities (click to expand)</summary>
+  <br />
+
+  - **Included tools:**
+    1. **JSON Formatter & Diff** — format, minify, sort keys, structural diff
+    2. **Regex Lab** — live match highlights & capture groups
+    3. **JWT Inspector** — client-side header/payload & expiry decoder
+    4. **WebCrypto Hash & UUID** — `SHA-256`/`384`/`512` for text & files + UUID v4
+    5. **Contrast & Time** — WCAG AA/AAA contrast checker & Unix timestamp converter
+  - **Source:** [ArkhamR/devtools-deck](https://github.com/ArkhamR/devtools-deck)
+
+</details>
+
+<details>
+  <summary><strong>Guestbook &amp; Quick Message</strong> — Leave a note on GitHub (click to expand)</summary>
+  <br />
+
+  Klik salah satu link di bawah untuk langsung buka form pesan di GitHub Issues:
+
+  - [Say Hi in Guestbook](https://github.com/ArkhamR/ArkhamR/issues/new?title=Guestbook%3A+Hi+Ran!&body=**From%3A**+%0A**Message%3A**+%0A)
+  - [Send Tool Feedback / Feature Request](https://github.com/ArkhamR/ArkhamR/issues/new?title=Guestbook%3A+Tool+Feedback&body=**Project%3A**+filemorph+%2F+tidyfiles+%2F+devtools-deck%0A**Feedback%3A**+%0A)
+  - [View All Guestbook Notes](https://github.com/ArkhamR/ArkhamR/issues?q=is%3Aissue+Guestbook+in%3Atitle)
+
+</details>
+
+---
+
 <h3 align="center">Tech Stack</h3>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=js,ts,py,lua,html,css,nodejs,react,git,github,vscode,blender&theme=dark&perline=6" alt="Tech Stack Icons" />
 </p>
-
----
-
-<h3 align="center">Featured Projects</h3>
-
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| **[filemorph](https://github.com/ArkhamR/filemorph)** | Browser file converter for images (`PNG`, `JPG`, `WebP`, `BMP`, `ICO`, `SVG`), data (`JSON`, `CSV`, `TSV`, `YAML`, `XML`, `MD`), and text/Base64. Runs locally without server uploads. | `JavaScript` `HTML5` `Canvas` |
-| **[tidyfiles](https://github.com/ArkhamR/tidyfiles)** | Python CLI to sort folders with rollback undo, batch rename files via regex/templates, detect SHA-256 duplicates, and convert `CSV`/`JSON`/`TSV`/`Markdown`. | `Python 3` `CLI` |
-| **[devtools-deck](https://github.com/ArkhamR/devtools-deck)** | Offline developer utilities: JSON formatter & diff, live Regex tester, JWT decoder, WebCrypto SHA hasher + UUID v4, color contrast checker, and Unix timestamps. | `JavaScript` `CSS3` `WebCrypto` |
 
 ---
 
