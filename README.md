@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="./assets/banner.png" alt="Welcome to Ran's GitHub" width="100%" />
+  <img src="./assets/banner.gif" alt="ARKHAMR — Monochrome Cyber-Noir Banner" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=900&color=E6EDF3&center=true&vCenter=true&width=680&height=38&lines=Hey%2C+I'm+Ran+(ArkhamR)+%E2%80%94+building+quiet%2C+useful+tools.;Local-First+Web+Apps+%C2%B7+Zero-Bloat+CLI+%C2%B7+Creative+Code.;Dark+Monochrome+Craft+%E2%80%94+Fast%2C+Private%2C+Zero+Noise." alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -15,6 +19,7 @@
   <a href="https://github.com/ArkhamR/devtools-deck">
     <img src="https://img.shields.io/badge/DEVTOOLS_DECK-0D1117?style=for-the-badge&logo=gnometerminal&logoColor=F0F6FC" alt="DevTools Deck" />
   </a>
+  <img src="https://komarev.com/ghpvc/?username=ArkhamR&label=VIEWS&color=161b22&style=for-the-badge" alt="Profile Views" />
 </p>
 
 ---
@@ -23,74 +28,66 @@
 
 <table>
   <tr>
-    <td width="54%" valign="top">
+    <td width="55%" valign="top">
 
 ```js
 const ran = {
   handle: "ArkhamR",
   pronouns: "he/him",
+  vibe: "dark monochrome // midnight craft",
   focus: [
     "Local-first Web Tools",
-    "CLI Automation & Utilities",
-    "Creative Code & 3D",
+    "Zero-dependency CLI Automation",
+    "Interactive 3D & Creative Code",
   ],
-  building: [
-    "filemorph (file converter)",
-    "tidyfiles (organizer CLI)",
-    "devtools-deck (dev suite)",
-  ],
-  stack: {
-    lang: ["JS", "TS", "Python", "Lua"],
-    web: ["HTML5", "CSS3", "Node.js"],
-    tools: ["Git", "Blender", "CLI"],
+  shipping: {
+    filemorph: "offline universal file converter",
+    tidyfiles: "smart organizer, renamer & dedupe CLI",
+    devtools: "monochrome developer Swiss Army knife",
   },
-  motto: "Fast, private, zero-bloat.",
+  philosophy: "Good tools stay fast, local, and quiet.",
 };
 ```
 
-> *"Good tools disappear into the workflow — fast, local, and built without noise."*
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&border=true" width="100%" alt="Random Dev Quote" />
+</p>
 
 </td>
-    <td width="46%" align="center" valign="middle">
-      <img src="./assets/coding-cat.svg" width="350" alt="Monochrome coding desk with cats" />
+    <td width="45%" align="center" valign="middle">
+      <img src="./assets/desk.gif" width="380" alt="Monochrome midnight coding desk with cats and rain" />
     </td>
   </tr>
 </table>
 
 ---
 
-<h3 align="center">Featured Tools</h3>
+<h3 align="center">Tech Stack &amp; Arsenal</h3>
 
-| Project | What it does | Stack |
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,py,lua,html,css,nodejs,react,git,github,vscode,blender&theme=dark&perline=6" alt="Tech Stack Icons" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/LOCAL--FIRST-11161D?style=for-the-badge&logoColor=F0F6FC" alt="Local-First" />
+  <img src="https://img.shields.io/badge/WEB_CANVAS_%26_CRYPTO-11161D?style=for-the-badge&logoColor=F0F6FC" alt="Web Canvas and Crypto" />
+  <img src="https://img.shields.io/badge/CLI_AUTOMATION-11161D?style=for-the-badge&logoColor=F0F6FC" alt="CLI Automation" />
+  <img src="https://img.shields.io/badge/MONOCHROME_UI-11161D?style=for-the-badge&logoColor=F0F6FC" alt="Monochrome UI" />
+</p>
+
+---
+
+<h3 align="center">Featured Open-Source Tools</h3>
+
+| Project | Highlights | Core Stack |
 | :--- | :--- | :--- |
-| **[filemorph](https://github.com/ArkhamR/filemorph)** | Privacy-first browser file converter for images (`PNG`/`JPG`/`WebP`/`BMP`/`ICO`/`SVG`), structured data (`JSON`/`CSV`/`TSV`/`YAML`/`XML`/`Markdown`), and text/Base64. Zero server uploads. | `JavaScript` `HTML5` `Canvas` |
-| **[tidyfiles](https://github.com/ArkhamR/tidyfiles)** | Zero-dependency Python CLI to organize messy folders with rollback undo, bulk-rename via regex templates, hunt SHA-256 duplicates, and convert `CSV`/`JSON`/`TSV`/`Markdown`. | `Python 3` `CLI` `stdlib` |
-| **[devtools-deck](https://github.com/ArkhamR/devtools-deck)** | Offline monochrome developer Swiss Army knife: JSON formatter & diff, live Regex lab, JWT & Base64 inspector, WebCrypto hash generator, color contrast converter, and timestamps. | `JavaScript` `CSS3` `WebCrypto` |
+| **[filemorph](https://github.com/ArkhamR/filemorph)** | Local-first browser converter for **Images** (`PNG`/`JPG`/`WebP`/`BMP`/`ICO`/`SVG`), **Data** (`JSON`/`CSV`/`TSV`/`YAML`/`XML`/`MD`), and **Text/Base64**. Zero uploads. | `JavaScript` `HTML5` `Canvas` |
+| **[tidyfiles](https://github.com/ArkhamR/tidyfiles)** | Zero-dependency Python CLI to organize directories with **safe rollback undo**, bulk regex/template rename, **SHA-256 duplicate hunter**, and tabular conversion. | `Python 3` `CLI` `stdlib` |
+| **[devtools-deck](https://github.com/ArkhamR/devtools-deck)** | Offline monochrome developer suite: **JSON diff & formatter**, live **Regex lab**, **JWT inspector**, **WebCrypto SHA hasher + UUID v4**, **WCAG contrast** & timestamps. | `JavaScript` `CSS3` `WebCrypto` |
 
 ---
 
-<h3 align="center">Technologies</h3>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/JAVASCRIPT-11161D?style=for-the-badge&logo=javascript&logoColor=F0F6FC" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TYPESCRIPT-11161D?style=for-the-badge&logo=typescript&logoColor=F0F6FC" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/PYTHON-11161D?style=for-the-badge&logo=python&logoColor=F0F6FC" alt="Python" />
-  <img src="https://img.shields.io/badge/LUA-11161D?style=for-the-badge&logo=lua&logoColor=F0F6FC" alt="Lua" />
-  <img src="https://img.shields.io/badge/HTML5-11161D?style=for-the-badge&logo=html5&logoColor=F0F6FC" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-11161D?style=for-the-badge&logo=css3&logoColor=F0F6FC" alt="CSS3" />
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/NODE.JS-11161D?style=for-the-badge&logo=nodedotjs&logoColor=F0F6FC" alt="Node.js" />
-  <img src="https://img.shields.io/badge/REACT-11161D?style=for-the-badge&logo=react&logoColor=F0F6FC" alt="React" />
-  <img src="https://img.shields.io/badge/GIT-11161D?style=for-the-badge&logo=git&logoColor=F0F6FC" alt="Git" />
-  <img src="https://img.shields.io/badge/GITHUB_ACTIONS-11161D?style=for-the-badge&logo=githubactions&logoColor=F0F6FC" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/BLENDER-11161D?style=for-the-badge&logo=blender&logoColor=F0F6FC" alt="Blender" />
-  <img src="https://img.shields.io/badge/VS_CODE-11161D?style=for-the-badge&logo=visualstudiocode&logoColor=F0F6FC" alt="VS Code" />
-</p>
-
----
-
-<h3 align="center">Statistics</h3>
+<h3 align="center">GitHub Analytics</h3>
 
 <p align="center">
   <img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=ArkhamR&show_icons=true&bg_color=0d1117&title_color=f0f6fc&text_color=c9d1d9&icon_color=f0f6fc&border_color=30363d&ring_color=f0f6fc&border_radius=10" alt="ArkhamR GitHub Stats" />
@@ -98,26 +95,13 @@ const ran = {
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ArkhamR&theme=github_dark" width="100%" alt="ArkhamR Contribution Overview" />
+  <img height="155" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=ArkhamR&layout=compact&langs_count=6&bg_color=0d1117&title_color=f0f6fc&text_color=c9d1d9&border_color=30363d&border_radius=10" alt="Most Used Languages" />
 </p>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=ArkhamR&layout=compact&bg_color=0d1117&title_color=f0f6fc&text_color=c9d1d9&border_color=30363d&border_radius=10" alt="Top Languages" />
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ArkhamR&theme=github_dark&utcOffset=8" alt="Productive Time" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ArkhamR&theme=transparent" width="100%" alt="ArkhamR Contribution Overview" />
 </p>
 
-<!--
-  OPTIONAL: SELF-HOSTED VIA GITHUB ACTIONS (MONOCHROME SNAKE)
-  Setelah masalah billing GitHub Actions terselesaikan dan workflow snake.yml selesai jalan,
-  hapus komentar HTML ini untuk menampilkan animasi ular monokrom:
-
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ArkhamR/ArkhamR/output/github-snake-dark.svg" width="100%" alt="Contribution Snake" />
-</p>
--->
-
----
-
-<p align="center">
-  <sub>crafted in monochrome · <strong>ArkhamR</strong></sub>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f2630,100:30363d&height=95&section=footer&text=crafted%20in%20monochrome%20%C2%B7%20ArkhamR&fontColor=c9d1d9&fontSize=15&fontAlignY=72" width="100%" alt="Footer Wave" />
 </p>
