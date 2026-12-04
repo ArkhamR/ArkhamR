@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=E6EDF3&center=true&vCenter=true&width=640&height=38&lines=Hey%2C+I'm+Ran+(ArkhamR);Web%2C+CLI+%26+3D+Developer;Building+practical+tools+%26+open+source+projects" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=E6EDF3&center=true&vCenter=true&width=640&height=38&lines=Hey%2C+I'm+Ran+(ArkhamR);Mobile%2C+Web+%26+Cyber;Building+apps%2C+tools+%26+security+utilities" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -43,12 +43,16 @@ const ran = {
   name: "Ran",
   handle: "ArkhamR",
   pronouns: "he/him",
-  role: "Web & Tools Developer",
+  focus: [
+    "Mobile Apps",
+    "Web Development",
+    "Cyber Security",
+  ],
   languages: [
+    "Dart",
     "JavaScript",
     "TypeScript",
     "Python",
-    "Lua",
   ],
   projects: [
     "filemorph",
@@ -67,74 +71,10 @@ const ran = {
 
 ---
 
-<h3 align="center">Interactive Project Explorer</h3>
-
-<details>
-  <summary><strong>filemorph</strong> — Browser File Type Converter (click to expand)</summary>
-  <br />
-
-  - **What it converts:**
-    - **Images:** `PNG`, `JPG`, `WebP`, `BMP (24-bit)`, `ICO`, `SVG` rasterization, `Base64 Data URI`
-    - **Structured Data:** `JSON` ↔ `CSV` ↔ `TSV` ↔ `YAML` ↔ `XML` ↔ `Markdown Table`
-    - **Text & Web:** `Markdown` ↔ `HTML`, `UTF-8 Base64`, `URL Encode / Decode`
-  - **Try or inspect:** [Repository](https://github.com/ArkhamR/filemorph) · `git clone https://github.com/ArkhamR/filemorph.git`
-
-</details>
-
-<details>
-  <summary><strong>tidyfiles</strong> — Zero-Dependency Python File CLI (click to expand)</summary>
-  <br />
-
-  ```bash
-  # Preview organizing a messy folder by category
-  tidyfiles organize ~/Downloads --by category --dry-run
-
-  # Apply & rollback anytime
-  tidyfiles organize ~/Downloads --by category
-  tidyfiles undo ~/Downloads
-
-  # Batch rename, find SHA-256 duplicates, or convert CSV/JSON/MD
-  tidyfiles rename ./assets --template "{index:03d}_{slug}{ext}" --dry-run
-  tidyfiles dupes ./backup
-  tidyfiles convert report.csv --to md
-  ```
-
-  - **Source:** [ArkhamR/tidyfiles](https://github.com/ArkhamR/tidyfiles)
-
-</details>
-
-<details>
-  <summary><strong>devtools-deck</strong> — Offline Developer Utilities (click to expand)</summary>
-  <br />
-
-  - **Included tools:**
-    1. **JSON Formatter & Diff** — format, minify, sort keys, structural diff
-    2. **Regex Lab** — live match highlights & capture groups
-    3. **JWT Inspector** — client-side header/payload & expiry decoder
-    4. **WebCrypto Hash & UUID** — `SHA-256`/`384`/`512` for text & files + UUID v4
-    5. **Contrast & Time** — WCAG AA/AAA contrast checker & Unix timestamp converter
-  - **Source:** [ArkhamR/devtools-deck](https://github.com/ArkhamR/devtools-deck)
-
-</details>
-
-<details>
-  <summary><strong>Guestbook &amp; Quick Message</strong> — Leave a note on GitHub (click to expand)</summary>
-  <br />
-
-  Klik salah satu link di bawah untuk langsung buka form pesan di GitHub Issues:
-
-  - [Say Hi in Guestbook](https://github.com/ArkhamR/ArkhamR/issues/new?title=Guestbook%3A+Hi+Ran!&body=**From%3A**+%0A**Message%3A**+%0A)
-  - [Send Tool Feedback / Feature Request](https://github.com/ArkhamR/ArkhamR/issues/new?title=Guestbook%3A+Tool+Feedback&body=**Project%3A**+filemorph+%2F+tidyfiles+%2F+devtools-deck%0A**Feedback%3A**+%0A)
-  - [View All Guestbook Notes](https://github.com/ArkhamR/ArkhamR/issues?q=is%3Aissue+Guestbook+in%3Atitle)
-
-</details>
-
----
-
 <h3 align="center">Tech Stack</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,py,lua,html,css,nodejs,react,git,github,vscode,blender&theme=dark&perline=6" alt="Tech Stack Icons" />
+  <img src="https://skillicons.dev/icons?i=flutter,dart,js,ts,py,html,css,nodejs,react,git,github,vscode,linux,kali&theme=dark&perline=7" alt="Tech Stack Icons" />
 </p>
 
 ---
